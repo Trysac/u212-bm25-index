@@ -12,8 +12,10 @@
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-bm25-index
+pip install "git+https://github.com/Trysac/u212-bm25-index"
 ```
 
 ## Usage
