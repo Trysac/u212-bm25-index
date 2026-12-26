@@ -36,7 +36,7 @@ index.save("index.json")
 loaded = BM25Index.load("index.json")
 ```
 
-See the [API documentation](https://pypi.org/project/trysac-bm25-index/) for details.
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the design.
 
 ## Development
 
